@@ -9,3 +9,8 @@ If what you are looking for is Casio exploits to get its full power, here are so
 ## Languages
 - [en](./docs/en)
 - [vn](./docs/vn) (no longer maintained)
+
+## Also check out
+
+* [Casio Machine Learning](https://github.com/nguyenphuminh/casio-machine-learning): Machine learning on Casio scientific calculators.
+
